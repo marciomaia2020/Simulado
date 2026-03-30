@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Filtrador Inteligente de Combinações - Dia de Sorte{% endblock %}
+
+{% block extra_css %}
+    <!-- Todos os estilos customizados aqui -->
+{% endblock %}
+
+{% block content %}
+    <!-- Todo o conteúdo do filtrador aqui -->
+{% endblock %}
+
+{% block extra_js %}
+    <!-- Todo o JavaScript aqui -->
+{% endblock %}

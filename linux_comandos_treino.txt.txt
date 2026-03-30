@@ -1,0 +1,82 @@
+GUIA BÁSICO DE COMANDOS LINUX (TREINO)
+
+==============================
+NAVEGAÇÃO DE DIRETÓRIOS
+==============================
+pwd        - mostra o diretório atual
+ls         - lista arquivos e pastas
+ls -l      - lista detalhada
+ls -a      - mostra arquivos ocultos
+cd nome    - entra na pasta
+cd ..      - volta uma pasta
+cd ~       - vai para a home
+
+==============================
+MANIPULAÇÃO DE ARQUIVOS
+==============================
+touch arquivo.txt      - cria arquivo vazio
+mkdir pasta            - cria pasta
+rm arquivo.txt         - remove arquivo
+rm -r pasta            - remove pasta
+cp origem destino      - copia arquivo
+mv origem destino      - move ou renomeia
+
+==============================
+VISUALIZAR ARQUIVOS
+==============================
+cat arquivo.txt        - mostra conteúdo
+less arquivo.txt       - visualização paginada
+head arquivo.txt       - primeiras linhas
+tail arquivo.txt       - últimas linhas
+
+==============================
+BUSCA
+==============================
+grep "texto" arquivo.txt    - busca texto
+find . -name "arquivo.txt"  - procura arquivo
+
+==============================
+SISTEMA
+==============================
+clear      - limpa o terminal
+history    - histórico de comandos
+whoami     - usuário atual
+uname -a   - informações do sistema
+
+==============================
+PERMISSÕES
+==============================
+chmod +x script.sh     - permissão execução
+chmod 777 arquivo      - libera tudo (cuidado)
+
+==============================
+REDE
+==============================
+ping google.com        - testa conexão
+ip a                   - mostra IP
+
+==============================
+PACOTES (UBUNTU/WSL)
+==============================
+sudo apt update        - atualiza lista
+sudo apt upgrade       - atualiza sistema
+sudo apt install nome  - instala programa
+
+==============================
+EXERCÍCIOS PRÁTICOS
+==============================
+1. Criar uma pasta chamada treino
+2. Entrar nela
+3. Criar um arquivo teste.txt
+4. Escrever algo nele:
+   echo "texto" > teste.txt
+5. Visualizar o conteúdo
+6. Copiar o arquivo
+7. Renomear o arquivo
+8. Deletar tudo
+
+==============================
+DICA
+==============================
+Criar arquivo para remover aviso:
+touch ~/.hushlogin

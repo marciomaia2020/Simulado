@@ -1,0 +1,8 @@
+-Conceitos de programação orientada a objetos em Python e C++;
+-Configuração e administração de sistemas operacionais (Linux, MacOS e Windows);
+-Fundamentos de testes unitários e CMake;
+-Princípios de engenharia de software e boas práticas de desenvolvimento;
+-Uso de ferramentas de versionamento com GitHub;
+-Uso do terminal bash.
+
+
